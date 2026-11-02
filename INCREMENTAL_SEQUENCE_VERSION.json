@@ -1,0 +1,134 @@
+{
+  "version": "1.0",
+  "status": "FROZEN_GLOBAL_v1.0 (all eight pools)",
+  "created": "2026-11-02T09:48:35",
+  "pre_hs_sequence_snapshot_hash_sha256": "1a5077a0a56b71a1f40a608911ecd2964712bc239e4cc2d230505da59e180787",
+  "global_sequence_hash_sha256": "370e081255c71b64c5921c0327239e69182e7db0ca11d44a023af0bcfe177c1b",
+  "per_pool_sequence_hash_sha256": {
+    "CQS_1_2": "69e3e63189e4426563dc806f6d377b5c4b371a7fcd27b474a0901925d442f84e",
+    "CQS_1_4": "2d4eb37f6ee914b2648fc0faf41f6be90cffedc038e8434cc6e533b8f2f971e3",
+    "CQS_1_10": "5d9929008d30fc4d6816206fa75086c068461a7ffdd586df79801afe4c23e631",
+    "SQS_1_2": "f48a4d9c1cef1dfdf23d349f641eb7bec13845ff72fb55442757f0c5df93304b",
+    "SQS_1_4": "94e29f54977d3a4628e49db5a939cc720ed0d3b1c0b7e33d18bfc7c188f90a39",
+    "SQS_1_10": "2ca6fd7b9ac31d0d0190642ef31ddd92e49685bf9e862d2615a8bbe458c14f55",
+    "HS_1_2": "e3a34359bb857179a0e8e2d3b5663d11637daf214a651ed4af0b77905d3a1dbb",
+    "HS_1_4": "8b43f6ad3c109769014de630d0e7e5d3e271fcdfd46fecee4c2a7dbd62004522"
+  },
+  "candidate_universe_hash_sha256": "b68a708afeb5a5f28f90130b619fbbbbfa5c07317319d46994040897a09bd6fc",
+  "registry": "docs/IISR_Bench/phase2a_schema_cqs_v2/IISR_INCREMENTAL_TRAJECTORY_REGISTRY_V2.csv (CQS=V2; SQS/HS=v1.1 rows) - used for set consistency; HS acquisition ORDER from the official ledger paired_unlock.json",
+  "official_hs_acquisition_ledger_sha256": {
+    "1_2_N030": "ce40f4219338df22a5c57e64d497632067f59ec9d59d7196f76f72959e747c18",
+    "1_2_N035": "ab453038e7e1a0a2073f408d21548a806b5df0c898de70c4ce7c5b7fb55e525a",
+    "1_2_N040": "423865e218e5a85383b9bfdbaacf144ad6495ce41526fd840acbf119cea66dee",
+    "1_2_N045": "fa8112d92661c8e6dd6a5202e3b807015a83ea1bf943a2730006a757d49294ea",
+    "1_2_N050": "d47fc0c48962f159311578962b37f249271d082577b055ce60201942ef4f9125",
+    "1_2_N055": "f54e7e83ec5a312dc3287bac8cbafc4a6ab5c8c1316bec3e539cb75653758682",
+    "1_2_N060": "ebe1a00215e67525cf7226fd6caa70073aae23346a8867be6a8a303462d988d6",
+    "1_2_N065": "3a1be98f842da52bf0358526a3cf93082df424a773be89b807a268154406190d",
+    "1_2_N070": "0474b10a1893f292fb58987106da2db3c4fe5a217c8e4ee58e8622584010cac5",
+    "1_2_N075": "a9c8fea2e3424abf01e4884ff7653e6c6785e58132cbe0aec5b22de7114bd6e4",
+    "1_2_N080": "d7b6411c9589bc7e3d59144d7ec2696b698344316026d46a15031dad27968471",
+    "1_2_N085": "d75968ff5cfe4ecfaece37e82cfe5ea549bc8e1dfcfa3dd77990bf1f73743c1b",
+    "1_2_N090": "d6d0cac5ed3f11748b1748065c3584d502869b34fafb88603cfe3d551afa842e",
+    "1_2_N095": "82f40b470e0f05af9fe2987a8b034b5f635c16249326cb3faff9904c2e705614",
+    "1_2_N100": "4d90e4a4387d4671a0059cbf923cf24395547ffe8d086e61b7e9696b4bbbb502",
+    "1_4_N030": "396c78ff827ba6804fd3758db603de785290791a39c34f0dd76fd1ee7cb8be22",
+    "1_4_N035": "9b63bc53ff441c627bca14d2710186cd072a07079e2adc97b19e83d6030f627b",
+    "1_4_N040": "669abf93d297f73f51af4d91a862db35dfdd0a7d6c4191bcea18afab7abf46f5",
+    "1_4_N045": "9234309e2089064301eea3befa9d112822c4897de5126690dbafc38ff39403c8",
+    "1_4_N050": "394291e1cb66ef58edf4f964643515f5df34fff917ab3145f3ca55bad95d6ffa",
+    "1_4_N055": "23b0fb649a3691de7b8cb7f59507f7292a6877adaf6fc6c0afa305856f891a8e",
+    "1_4_N060": "acc24851f81aaf4c6f651e0bab89f8baef94c7375e350cc1c0ba67ab5e07599f",
+    "1_4_N065": "b67e39b5e45877a8b3feedfd4e29384417fc5ca36ad2c91f52eafb35b0e6443d",
+    "1_4_N070": "43313128ed993644814e30a3451495112f49a254b293717b58b54b622092de92",
+    "1_4_N075": "98c69bfd4672afa2a0a4530746166a4f7b0409e8de2f0551dcb0de98fc0c1964",
+    "1_4_N080": "adee16a2be63ba8ac80214033e1e3bd4781d7ccfbc15def62ff29ebd27ca3e6a",
+    "1_4_N085": "71578381e69d747241ef4c51d291f5b3149081f038449e1ba2be0dda8951c6e6",
+    "1_4_N090": "dd249175ac57e5ab6f2994cc3c76985d5366cb440ead62ef2d461c9401adf3d7",
+    "1_4_N095": "ba032a32faa7e5c000001d0c66d00ffdaed313d08b2cd539c00c0e71789a4904",
+    "1_4_N100": "ee4031dff91889f1566dfde24c27701cd89153d0f50f6f9cbf2b126c928d0125"
+  },
+  "weights": {
+    "order": "wc,wu,wb,wd",
+    "CQS_1_2": [
+      0.35,
+      0.2,
+      0.15,
+      0.3
+    ],
+    "CQS_1_10": [
+      0.35,
+      0.2,
+      0.2,
+      0.25
+    ],
+    "SQS_1_4": [
+      0.35,
+      0.2,
+      0.2,
+      0.25
+    ],
+    "SQS_1_10": [
+      0.3,
+      0.2,
+      0.25,
+      0.25
+    ],
+    "HS_1_2": [
+      0.333,
+      0.0,
+      0.4,
+      0.267
+    ],
+    "HS_1_4": [
+      0.333,
+      0.0,
+      0.4,
+      0.267
+    ],
+    "full_pool_completion_CQS_1_4": [
+      0.35,
+      0.2,
+      0.2,
+      0.25
+    ],
+    "full_pool_completion_SQS_1_2": [
+      0.35,
+      0.2,
+      0.2,
+      0.25
+    ]
+  },
+  "score_definitions": "Sc occupancy gaps; Sd max-min standardised parameter distance (+ within-batch same-geometry penalty); Su GP predictive std (HS: 0); Sb predictor-derived exp(-|E_hat-0.05|/0.02); see rule files",
+  "normalization": "Sc: min-max over remaining; Sd: / max over remaining; Su: min-max per method then mean; Sb: raw in [0,1]",
+  "batch_size": 5,
+  "random_seed_note": "selection is deterministic; seed 20260809 is the official GP seed; 20261102 used only in sensitivity trials",
+  "selection_rules_sha256": "7396388ea0c603390d2f085742437827d601fa0374cc7f95445f5b6eaf113dae",
+  "hs_rules_addendum_sha256": "d23421ef31073e21745525abc77bf350b5de4002196055340352f792ca4fc72c",
+  "selection_script_sha256": "601863a6bf9ffffec7949d54208de76dd06b9cbd9bd0dc95854a57b256d2f0ed",
+  "hs_selection_script_sha256": "b3824a5d652ebab8057254f3ed69cfcc9df955b11e5bcceb436999a5e9d1aae8",
+  "decoder_provenance": {
+    "code/HS/representation/hs_frozen_representation.py": "2266d909226f62ea0cef0f53dd772cc0a64206185c499662102c5340cecbc384",
+    "code/HS/preprocessing/hs_preprocessing/representation.py": "8ace770a4f18a7e64dc3fbabe44da75883df84f4c97af39675c1bf20d3034efd",
+    "code/HS/preprocessing/hs_preprocessing/raw.py": "bed9c7bf033b800e729e076d15b1e70dca5bd1f13703e0015f28a8f8dd55db3f",
+    "code/HS/gp_al/hs_gp_al/model.py": "aba2105f661512f248b1ad027cca4b5edc119d7c33b14b5fd80651733910b6a4",
+    "code/HS/gp_al/hs_gp_al/data.py": "8c23c88a1a5920e1593f9593f3b26a09edbdd4b54c95f7e3ca6bc8951e6c54fd",
+    "code/CQS/1_10/surrogate/gp_baseline.py": "69e34cdd3c27c8a7eed0e68cfa68ff0d7383b39b73f123e2337f945ea4194c62",
+    "code/HS/representation/HS_REPRESENTATION_CONFIG.json": "713e5c00640adc877bf1f2545d18af63285d4f4c134321e43e4b61d599860a74",
+    "processed/HS/representation/HS_REPRESENTATION_FREEZE.json": "e9b0f2fc2f1590f7bb3edeaefa1f47d89fc979b2a4cf856c67a76d2504dc841b",
+    "code/HS/gp_al/HS_GP_AL_FORMAL_CONFIG.json": "017c63c71c00516c398bb34bfed8e5044a5f36e1c4dded2b19080f251c9df81e",
+    "decoder_numerical_validation_csv": "dac2ddf2d69b377e5e44a00dc18810a4ec90eccdcb55c17b56151d391bddbf70"
+  },
+  "decoder_provenance_hash_sha256": "fd331836f18640ceed0cdcb53e0bfee6f4562fb0a9f5d8f1e35e38593e2a3520",
+  "per_pool_selected_ids_sha256": {
+    "CQS/1_2": "df876a02e93c754ec9b517879cb379d057405e6e722827a7940fb10351162ccc",
+    "CQS/1_10": "32be2ae179f14f5df3a3e245c7affdc9bf6e357aeebed838845dc77ba26ea0d0",
+    "SQS/1_4": "0ed5b3c5d2ff5e44fda4438a2871ed9d5fabc085037836c2d052c1cc9941a5c8",
+    "SQS/1_10": "8e586ea7be21d53eecb94cb969d4eeb7d5b04119336d7d3367972cbc322102b4",
+    "CQS/1_4": "e81e8c11df859982ee733603e4b967cd6c48c827a706de1a32338689e2c7e515",
+    "SQS/1_2": "59c0051783c1136caaf6409c87a528a924c5dbca722f463ba8d774ac054d1d4c",
+    "HS/1_2": "caf12082e6a5610ae13fd3038f37a25f3f41fbff335899d3bc1673df10d44b1b",
+    "HS/1_4": "02203b9d53a04d6e3f2655fd869d94643df7cb2fae82a3139910a3945cb64600"
+  },
+  "note": "N30-N100 original sequences unchanged (CQS/SQS from Registry V2; HS order from the official ledger). SQS RELEASE_BASE_UNION is the union of three method-specific N100 sets and is not N100. Any change requires sequence v2.0."
+}

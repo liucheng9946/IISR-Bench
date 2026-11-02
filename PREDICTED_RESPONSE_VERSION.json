@@ -1,0 +1,98 @@
+{
+  "version": "1.0",
+  "name": "Predicted Response Asset v1.0",
+  "created": "2026-11-02T10:00:58",
+  "global_incremental_sequence_hash_sha256": "370e081255c71b64c5921c0327239e69182e7db0ca11d44a023af0bcfe177c1b",
+  "predictor_configs": {
+    "CQS/1_10": {
+      "predictor_version": "IISR-final-predictor-CQS-v1.0",
+      "training_n": 295,
+      "training_candidate_ids_hash": "32be2ae179f14f5df3a3e245c7affdc9bf6e357aeebed838845dc77ba26ea0d0",
+      "kernel_config_hash_by_method": {
+        "CSL": "2cd88f9f2585e6a68affeae8b0f742a13c91ea6f40d93a02afff1a0a7923e8ee",
+        "DA": "2cd88f9f2585e6a68affeae8b0f742a13c91ea6f40d93a02afff1a0a7923e8ee"
+      },
+      "normalization_hash": "9045c49f73464d30289ca4e37063c5347ad696d14e061fc8015d1a3f6343a6b4",
+      "n_predicted_candidates": 160
+    },
+    "CQS/1_2": {
+      "predictor_version": "IISR-final-predictor-CQS-v1.0",
+      "training_n": 235,
+      "training_candidate_ids_hash": "df876a02e93c754ec9b517879cb379d057405e6e722827a7940fb10351162ccc",
+      "kernel_config_hash_by_method": {
+        "CSL": "315039a565038d1334fb156025a9fa1dcd861dc745f0bdce9f7aace1fa227484",
+        "DA": "315039a565038d1334fb156025a9fa1dcd861dc745f0bdce9f7aace1fa227484"
+      },
+      "normalization_hash": "cbb88f9aff8fa1f57affaf00c788c7f3b79ebe28d918d69afbf849dd4f0334b3",
+      "n_predicted_candidates": 325
+    },
+    "HS/1_2": {
+      "predictor_version": "HS-official-frozen-pipeline-final-v1.0",
+      "training_n": 248,
+      "training_candidate_ids_hash": "df70606c2e3ac78c3a53629b8a81b0dedfe953d06b11542ce693fce43ae45c7e",
+      "kernel_config_hash_by_method": {
+        "CSL": "3f7873daee99b94bb65ea1e2c3c8dfa3cb1b8e0fb29def2af8eedf962479209a",
+        "DA": "8822ba478e4f7730aacb81c75336d9f71b4688c44330457c28f0ca16c48f8c56"
+      },
+      "normalization_hash": "official-state-refit (see fit_ids/ledger hashes)",
+      "n_predicted_candidates": 62
+    },
+    "HS/1_4": {
+      "predictor_version": "HS-official-frozen-pipeline-final-v1.0",
+      "training_n": 198,
+      "training_candidate_ids_hash": "15d9eb707b7e03c4904d24e71fa706690b657a587818cb6e25c4e968b19fdce0",
+      "kernel_config_hash_by_method": {
+        "CSL": "e8bf88f729f7c9d65531e4dbdca24456ddfba15e87d58d41c9822570d6eb61b1",
+        "DA": "2d52ad768efe0ff8dcb2d2066d5a57044b530538d79fc0346cd55743fc4175bd"
+      },
+      "normalization_hash": "official-state-refit (see fit_ids/ledger hashes)",
+      "n_predicted_candidates": 52
+    },
+    "SQS/1_10": {
+      "predictor_version": "IISR-final-predictor-SQS-v1.0",
+      "training_n": 221,
+      "training_candidate_ids_hash": "8e586ea7be21d53eecb94cb969d4eeb7d5b04119336d7d3367972cbc322102b4",
+      "kernel_config_hash_by_method": {
+        "CSL": "3574a855cdd64d0733c8b136d355c19b5371a162ac8a71399e35f9b35d995294",
+        "DA": "4f27adf9f061f84b3d53a191fc01232b0a95e5dd9551b0f33a1df6e0f77f939a",
+        "GSL": "4009095916c1b308c10787f611e4b84477393fb8ed02cddeff45b6fe601880a5"
+      },
+      "normalization_hash": "009af66ba2aae2b0dd1cda088b04b4dea98c28c791fe49877f697ca37bce3a61",
+      "n_predicted_candidates": 234
+    },
+    "SQS/1_4": {
+      "predictor_version": "IISR-final-predictor-SQS-v1.0",
+      "training_n": 267,
+      "training_candidate_ids_hash": "0ed5b3c5d2ff5e44fda4438a2871ed9d5fabc085037836c2d052c1cc9941a5c8",
+      "kernel_config_hash_by_method": {
+        "CSL": "7ee1bea1fe3e7352ed26807a4112fe93b887a4ede52ac089a0ce9ebc16878d45",
+        "DA": "b3a9e1933921cda653e809ef02b21ff115d17817a78cd20ebff61f2ca389f2de",
+        "GSL": "2bf6f8cf4ca118fc5000605cfd814c215c9e0333c1eb58e7ef3347b7a593258f"
+      },
+      "normalization_hash": "773e7224f169b9f7e3d3cf7b41a53e60097d23960162a2be572c59539281e0c4",
+      "n_predicted_candidates": 118
+    }
+  },
+  "hs_decoder": {
+    "decoder_hash": "f310bf3fa60862aab9308fe53c9623461e234c2055f792522c2d629cb991edbf",
+    "validation": "HS_DECODER_VALIDATED (60/60 formal stages reproduce persisted latents and official physical metrics exactly)",
+    "pipeline": "official frozen HS representation pipeline"
+  },
+  "pool_counts": {
+    "CQS/1_10": 160,
+    "CQS/1_2": 325,
+    "HS/1_2": 62,
+    "HS/1_4": 52,
+    "SQS/1_10": 234,
+    "SQS/1_4": 118
+  },
+  "empty_pools": {
+    "CQS/1_4": 0,
+    "SQS/1_2": 0
+  },
+  "total_predicted_candidates": 951,
+  "total_candidate_method_records": 2254,
+  "generation_script_sha256": "ce4f6e0da0824f7123b0cf006750488c680fb7e427ed9fce1ec71cd5ca9b7c82",
+  "output_manifest_sha256": "37d65af8d27d583ba7e8c6b4634ecc5e8984be6c1b89c3bf4dde9cdedde9f83c",
+  "policy": "direct unmodified outputs of the frozen predictors; no residual correction, calibration or replacement with any internal response; Formal TEST never in training; predicted responses never overwrite Reference"
+}
